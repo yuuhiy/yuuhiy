@@ -277,4 +277,40 @@ technical innovation, collaboration, and responsible knowledge sharing.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
+
+## ☕ Support My Work
+
+<div align="center">
+
+### Enjoying my projects? Found my tools useful?
+
+If you would like to support my work, consider buying me a coffee.
+
+Your support helps me dedicate more time to:
+
+🛡️ Security Research & Offensive Security Projects
+
+💻 Software Development & Open-Source Contributions
+
+🎮 Gaming Projects & Companion Applications
+
+🤖 Game Assistants & Community Tools
+
+💜 Creating Free and Accessible Resources
+
+<br>
+
+[![Ko-fi](https://img.shields.io/badge/Support%20Me%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/yuuhiy)
+
+<br>
+
+*Donations are completely optional. Every contribution,
+no matter the size, is greatly appreciated.*
+
+**💜 Built with passion. Supported by the community.**
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+**FREE PROJECTS • OPEN SOURCE • COMMUNITY FIRST**
+
 </div>
