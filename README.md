@@ -78,22 +78,6 @@ learning.
 
 ---
 
-## 🔬 Research & Technical Focus
-
-- 🎯 Offensive Security & Adversary Emulation
-- 🔴 Red Team Operations
-- 🐞 Vulnerability Discovery & Analysis
-- ⚙️ Exploit Development & Binary Exploitation
-- 🔍 Reverse Engineering & Binary Analysis
-- 🧠 Memory Corruption & Low-Level Security
-- 🏗️ Operating System Internals
-- 🛠️ Custom Security Tooling & Automation
-- 🌐 Attack Surface Analysis
-- 👥 Social Engineering & Human Attack Vectors
-- 🔐 Security Mechanisms & Mitigations
-- 💻 Software Development & Engineering
-
----
 
 ## 🖥️ Technical Ecosystem
 
@@ -138,7 +122,7 @@ developing tools for other games and their communities.
 | Project Category | Description |
 |:---|:---|
 | 🤖 **Game Assistants** | Intelligent companion applications and player assistance tools |
-| 📱 **Companion Applications** | Desktop, mobile, and web applications for players |
+| 📱 **Companion Applications** | Desktop and web applications for players |
 | 📊 **Progress Trackers** | Tools for tracking achievements, collections, and progression |
 | 🗺️ **Interactive Resources** | Interactive maps, guides, and information platforms |
 | 📚 **Game Databases** | Organized and accessible in-game information |
